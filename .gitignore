@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.env.local
+backend/venv/
+backend/route53.db
+__pycache__/
+*.pyc
